@@ -1,0 +1,73 @@
+{
+    "id": "4a8b2c",
+    "kpis": {
+        "nombre_negocio": "Mi Negocio de Alimentación",
+        "ingresos_anuales": 395940.0,
+        "margen_bruto_pct": 40.903167146537356,
+        "ebitda_anual": -3648.0,
+        "resultado_neto": -15423.649793862824,
+        "punto_muerto_mes": 33738.218731475994
+    },
+    "mensual": [
+        {
+            "mes": "Ene",
+            "ingresos": 47718.08,
+            "ebitda": -2139.4559999999983
+        },
+        {
+            "mes": "Feb",
+            "ingresos": 48269.72,
+            "ebitda": -1977.5039999999972
+        },
+        {
+            "mes": "Mar",
+            "ingresos": 53234.48,
+            "ebitda": -519.9359999999979
+        },
+        {
+            "mes": "Abr",
+            "ingresos": 53234.48,
+            "ebitda": -519.9359999999979
+        },
+        {
+            "mes": "May",
+            "ingresos": 56544.32000000001,
+            "ebitda": 451.775999999998
+        },
+        {
+            "mes": "Jun",
+            "ingresos": 57647.600000000006,
+            "ebitda": 775.6800000000039
+        },
+        {
+            "mes": "Jul",
+            "ingresos": 62060.719999999994,
+            "ebitda": 2071.296000000002
+        },
+        {
+            "mes": "Ago",
+            "ingresos": 51027.92,
+            "ebitda": -1167.7439999999951
+        },
+        {
+            "mes": "Sep",
+            "ingresos": 56544.32000000001,
+            "ebitda": 451.775999999998
+        },
+        {
+            "mes": "Oct",
+            "ingresos": 56544.32000000001,
+            "ebitda": 451.775999999998
+        },
+        {
+            "mes": "Nov",
+            "ingresos": 52131.2,
+            "ebitda": -843.8400000000001
+        },
+        {
+            "mes": "Dic",
+            "ingresos": 52682.83999999999,
+            "ebitda": -681.8880000000026
+        }
+    ]
+}
